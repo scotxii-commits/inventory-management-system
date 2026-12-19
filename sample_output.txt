@@ -1,0 +1,15 @@
+Rejected: Insufficient stock for OIL-1L: have 25, asked 30.
+=== Inventory Report ===
+COF-1KG  Coffee Beans 1kg   stock  34  price 12.50
+HON-350  Honey Jar 350g     stock   3  price 9.50
+OIL-1L   Olive Oil 1L       stock  25  price 11.00
+TEA-250  Green Tea 250g     stock  28  price 7.25
+Total units:   90
+Retail value:  931.50
+Cost value:    589.50
+Sales revenue: 94.00
+Sales profit:  34.00
+Top seller:    COF-1KG (6 units)
+Low-stock alerts:
+  ! HON-350 Honey Jar 350g: 3 left (reorder at 6)
+Saved inventory.json
